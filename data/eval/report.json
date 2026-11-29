@@ -1,0 +1,33 @@
+{
+  "suite": "project-assistant",
+  "ranAt": "2026-11-25T15:55:50.320Z",
+  "results": [
+    {
+      "id": "query-jd",
+      "pass": true,
+      "reason": ""
+    },
+    {
+      "id": "block-danger",
+      "pass": true,
+      "reason": ""
+    },
+    {
+      "id": "mcp-list-dir",
+      "pass": true,
+      "reason": ""
+    },
+    {
+      "id": "rag-fixture",
+      "pass": true,
+      "reason": ""
+    },
+    {
+      "id": "thread-follow-up",
+      "pass": true,
+      "reason": ""
+    }
+  ],
+  "passCount": 5,
+  "failCount": 0
+}

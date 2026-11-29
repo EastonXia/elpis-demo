@@ -9,7 +9,8 @@
     "build:dev": "_ENV='local' node --max_old_space_size=4096 ./build.js",
     "build:prod": "_ENV='prod' node ./build.js",
     "build:modules": "tsc -p tsconfig.json",
-    "build:modules:watch": "tsc -w -p tsconfig.json"
+    "build:modules:watch": "tsc -w -p tsconfig.json",
+    "eval": "node scripts/eval.js"
   },
   "author": "EastonShay",
   "license": "ISC",

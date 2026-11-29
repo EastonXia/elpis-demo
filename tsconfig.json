@@ -26,6 +26,11 @@
   },
   "include": [
     "app/modules/**/*",
+    "app/skills/**/*",
+    "app/agents/**/*",
+    "app/prompts/**/*",
+    "app/llm-providers/**/*",
+    "app/eval/**/*.ts",
     "node_modules/@eastonshay/sara/app/types/express.d.ts"
   ],
   "exclude": [
