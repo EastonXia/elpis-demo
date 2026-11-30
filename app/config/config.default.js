@@ -71,6 +71,9 @@ module.exports = {
         }
       }
     },
+    runtime: {
+      maxIterations: 5,
+    },
     store: {
       trace: './data/trace',
       vector: {
