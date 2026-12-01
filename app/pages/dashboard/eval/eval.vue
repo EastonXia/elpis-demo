@@ -54,8 +54,7 @@ const report = ref({ suite: '', ranAt: '', results: [], passCount: 0, failCount:
 
 // 报告接口走 /api，灌库走 /api/ai（与 agent 同一鉴权链路）
 const REPORT_API = '/api/eval/report';
-const INGEST_API = '/api/ai/rag/ingest';
-const FIXTURES_PATH = './data/fixtures';
+const INGEST_API = '/api/eval/ingest';
 
 async function loadReport() {
   loading.value = true;
@@ -82,7 +81,6 @@ async function onIngest() {
   const res = await $curl({
     method: 'post',
     url: INGEST_API,
-    data: { path: FIXTURES_PATH },
     errorMessages: '灌库失败',
   });
   ingesting.value = false;

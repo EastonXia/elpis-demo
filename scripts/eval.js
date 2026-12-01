@@ -117,7 +117,7 @@ async function main() {
 
   const cookie = await login();
   // rag-fixture 依赖索引，先灌库
-  await api('POST', `${apiBase}/rag/ingest`, cookie, { path: './data/fixtures' });
+  await api('POST', `${origin}/api/eval/ingest`, cookie);
 
   const results = [];
   for (const suite of suites) {

@@ -1,4 +1,4 @@
-import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/app/ai/llm/llm.interface";
+import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/dist/ai/contracts";
 
 export interface DashscopeNativeOptions {
   /** 原生网关地址，例如 https://dashscope.aliyuncs.com/api/v1 */

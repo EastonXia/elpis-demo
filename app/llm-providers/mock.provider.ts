@@ -1,4 +1,4 @@
-import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/app/ai/llm/llm.interface";
+import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/dist/ai/contracts";
 
 /** 固定回复文本，便于在断网 / Eval 复现时一眼辨认返回来自 Mock。 */
 export const MOCK_REPLY = "[mock] 这是 Mock Provider 的固定回复，未调用任何模型。";

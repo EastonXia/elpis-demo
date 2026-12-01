@@ -5,7 +5,7 @@ import { systemPrompt } from "../prompts/project-assistant.prompt";
 const agent: AgentDefinition = {
   name: "project-assistant",
   skills: ["project-query"],
-  tools: ["service.invoke", "list_directory", "retrieve"],
+  tools: ["list_directory", "retrieve"],
   prompt: systemPrompt,
 };
 

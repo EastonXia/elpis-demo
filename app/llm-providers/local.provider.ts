@@ -1,4 +1,4 @@
-import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/app/ai/llm/llm.interface";
+import type { LlmChatOptions, LlmMessage, LlmProvider } from "@eastonshay/sara/dist/ai/contracts";
 
 /** 固定回复文本，用于验证「内网自部署」扩展路径已走通。 */
 export const LOCAL_REPLY = "[local] 内网自部署模型返回";
